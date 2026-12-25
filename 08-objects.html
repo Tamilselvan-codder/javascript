@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Object</title>
+  </head>
+  <body>
+    <script>
+      const product = {
+        name:'Car toy',
+        price:20.45
+      };
+      console.log(typeof product);
+      console.log(product.name);
+
+      product.name = 'Socks';
+
+      product.newProperty = 3;
+      console.log(product);
+      console.log(product.name);
+
+      delete product.newProperty;
+      console.log(product);
+    </script>
+  </body>
+</html>

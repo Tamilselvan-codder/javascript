@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Cart quantity</title>
+  </head>
+  <body>
+    <button onclick="
+      console.log(`Cart quantity:${cartQuantity}`);
+      ">Show Quantity</button>
+    <button onclick="
+      updatedCartQuantity(1);
+    ">Add to cart</button>
+    <button onclick="
+     updatedCartQuantity(2);
+    ">+2</button>
+    <button onclick="
+      updatedCartQuantity(2);
+    ">+3</button>
+    <button onclick="
+      updatedCartQuantity(4);
+    ">+4</button>
+    <button onclick="
+      updatedCartQuantity(5);
+    ">+5</button>
+    <button onclick ="
+      cartQuantity = 0;
+      console.log('cart was Reset');
+      console.log(`Cart quantity:${cartQuantity}`);
+    ">Reset cart</button>
+    <button onclick="
+      updatedCartQuantity(-1);
+    ">Remove from Cart</button>
+    <button onclick="
+      updatedCartQuantity(-2);
+    ">-2</button>
+    <button onclick ="
+      updatedCartQuantity(-3);
+    ">-3</button>
+    <script>
+      let cartQuantity = 0;
+
+      function updatedCartQuantity(change){
+        if(cartQuantity + change >10){
+          alert('The cart is full');
+        }
+        else if(cartQuantity + change <0){
+          alert('Not enough items in the cart');
+        }
+        else{
+          cartQuantity+=change;
+          console.log(`cart Quantity: ${cartQuantity}`);
+        }
+      }
+    </script>
+  </body>
+</html>
